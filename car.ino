@@ -32,9 +32,9 @@ void setup() {
   M4.setSpeed(Speed);
 }
 void loop() {
-  //Obstacle();
-  //Bluetoothcontrol();
-  //voicecontrol();
+  Obstacle();
+  Bluetoothcontrol();
+  voicecontrol();
 }
 void Bluetoothcontrol() {
   if (Serial.available() > 0) {
